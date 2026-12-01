@@ -1,6 +1,6 @@
 cask "patchlook" do
-  version "0.1.8"
-  sha256 "5ac6b41b00fd0bdf74e5a05b99788b262cd4f5acc46548cd24da105e64cd0b35"
+  version "0.1.9"
+  sha256 "f4bcd17a9a16090ba77253f85f075b0c2a79285f8f113560ecccc964eaa69a63"
 
   url "https://github.com/worldtheater/patchlook/releases/download/v#{version}/patchlook-#{version}-darwin-arm64.zip"
   name "Patchlook"
